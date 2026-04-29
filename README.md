@@ -1,6 +1,6 @@
 # azure_ai_search
 
-A local, from-scratch simulation of the full **Azure AI Search Hybrid Search** pipeline — keyword search (BM25) + vector search (embeddings) merged with Reciprocal Rank Fusion, then reranked by a cross-encoder.
+A local, from-scratch simulation of the full **Azure AI Search Hybrid Search** pipeline: keyword search (BM25) + vector search (embeddings) merged with Reciprocal Rank Fusion, then reranked by a cross-encoder.
 
 Uses the markdown files in `files_converted/` as the embedded document database.
 
